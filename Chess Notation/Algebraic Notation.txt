@@ -1,0 +1,68 @@
+How to Write Moves (Algebraic Notation)
+
+This is called Algebraic Notation.
+
+Piece Letters
+Piece	Letter
+King	K
+Queen	Q
+Rook	R
+Bishop	B
+Knight	N
+Pawn	(no letter)
+
+
+🔹 Basic Move Examples
+
+Pawn move
+
+e4 → Pawn moves to e4
+(no letter because it’s a pawn)
+
+Knight move
+
+    Nf3 → Knight goes to f3
+
+Queen move
+
+    Qg2 → Queen goes to g2
+    Bishop move
+    Bb5 → Bishop goes to b5
+
+
+🔹 Captures
+
+Use x for capture.
+
+Qxg2 → Queen captures something on g2
+Nxe5 → Knight captures piece on e5
+exd5 → Pawn from e-file captures on d5
+
+🔹 Check & Checkmate
+
+→ Check
+    Example: Qh7+
+
+→ Checkmate
+    Example: Qh7#
+
+🔹 Castling
+
+O-O → Kingside castling
+O-O-O → Queenside castling
+
+🔹 Promotion
+
+Write "="
+
+Example:
+
+    e8=Q → Pawn promotes to Queen
+    exd8=N → Pawn captures and promotes to Knight
+
+🔹 When Two Pieces Can Go to Same Square
+
+You must specify which one:
+
+    Nbd2 → Knight from b-file goes to d2
+    R1e1 → Rook from rank 1 goes to e1

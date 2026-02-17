@@ -1,0 +1,21 @@
+Scotch Opening
+
+W=e4; B=e5; W=f3; B=Bc6; W=d4; B=d4; W=Bc4; B=Bb4; W=c3; B=d4xc3; W=b2xc3;
+B=Be7; W=Qd5(Threatening checkmate in f7); B=Nh6; W=Bxh6; B=O-O;
+W=Be3
+
+Note:-
+After the 6th move, if black plays Bc5, white plays Bxf7 then Black does Kxf7; W=Qd5; B=Ke8; W=Qh5;
+B=g6; W=Qxc5.If he doesn't play g6 and goes to a dark square eat the bishop with check.If he plays
+Bd6 after the 6th move, he just ruined his pawns way and if he plays Ba5 then W=Qb3 threatening f7 
+B=Qc7; W=O-O.
+
+Note 2:-
+If he doesn't play Bb4 in the 4th move and instead plays Bc5 then W=c3; B=d4xc3; W=bxf7; B=Kxf7; 
+W=Qd5; B=Ke8; W-Qh5; B=g6; W=Qxc5
+
+Note 3:-
+After W=c3 from 'Note 2' if b=Nf6 then W=e5; B=Ng4; W=c3xd4 if B=Ne4 instead of Ng4 then white does
+Bd5 trapping the knight and if te knight goes to anywhere else its just bad and now continuing from
+Nh5 if white doesn't wanna eat the pawn then he does Ng5 attacking the knight with the Queen as well
+as fork on f7 if B=Nxe5; W=Nxf8; B=Nxf7; W=Bxf7; B=Kxf7; W=Qxh5; B=(Any move with the king); W=Qxc5

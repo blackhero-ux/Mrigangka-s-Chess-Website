@@ -1,0 +1,25 @@
+Chessboard Coordinates (a1, b2, etc.)
+
+The chessboard uses a coordinate system:
+
+    Files (columns) → labeled a to h
+    Ranks (rows) → numbered 1 to 8
+
+So every square has a name like:
+    a1
+    e4
+    h8
+
+Important:
+    From White’s perspective:
+        Bottom-left corner = a1
+        Bottom-right corner = h1
+        Top-left corner = a8
+        Top-right corner = h8
+
+So:
+    e4 means file e + rank 4.
+    g2 means file g + rank 2.
+
+White pieces start on ranks 1 and 2.
+Black pieces start on ranks 7 and 8.

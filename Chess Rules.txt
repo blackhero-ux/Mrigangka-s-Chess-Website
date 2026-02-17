@@ -1,0 +1,127 @@
+CHESS RULES:
+
+
+1. Objective of the Game:-
+The goal is to checkmate your opponent's king - meaning:
+The king is in check (under attack), and there is no legal move to escape.
+
+_________________________________________
+
+2. Chessboard Setup
+8x8 board (64 squares).
+Each player starts with 16 pieces:
+
+1 King
+1 Queen
+2 Rooks
+2 Bishops
+2 Knights
+8 Pawns
+
+White moves first.
+
+_________________________________________
+
+3. How Each Piece Moves
+♔ King
+
+Moves 1 square in any direction.
+Cannot move into check.
+
+♕ Queen
+
+Moves any number of squares in any direction (straight or diagonal).
+
+♖ Rook
+
+Moves any number of squares horizontally or vertically.
+
+♗ Bishop
+
+Moves any number of squares diagonally.
+
+♘ Knight
+
+Moves in an L-shape:
+2 squares one direction + 1 square sideways.
+Can jump over pieces.
+
+♙ Pawn
+
+Moves forward 1 square.
+On first move, can move 2 squares.
+Captures diagonally.
+
+Special rules:-
+
+En passant
+Promotion
+_________________________________________
+
+4. Special Moves
+
+🔹 Castling
+
+Move king and rook at the same time.
+
+Conditions:
+
+King and rook haven’t moved.
+No pieces between them.
+King not in check.
+King does not pass through check.
+
+🔹 En Passant
+
+If a pawn moves 2 squares forward and lands beside your pawn,
+You can capture it as if it moved only 1 square.
+Must be done immediately on the next move.
+
+🔹 Promotion
+
+When a pawn reaches the last rank,
+It must be promoted to:-
+
+Queen (most common)
+Rook
+Bishop
+Knight
+
+_________________________________________
+
+5. Check & Checkmate
+
+Check: King is under attack.
+Player must remove the threat by:
+Moving the king,
+Blocking the attack,
+Capturing the attacking piece.
+
+Checkmate: No legal move to escape check, Game over.
+
+_________________________________________
+
+6️⃣ Draw Rules
+
+A game can end in a draw by:
+
+Stalemate – No legal moves, but king not in check.
+Threefold repetition – Same position occurs 3 times.
+50-move rule – 50 moves without pawn movement or capture.
+Insufficient material – Not enough pieces to checkmate (e.g., king vs king).
+Agreement – Both players agree to draw.
+
+_________________________________________
+
+7️⃣ Illegal Moves
+
+Moving a piece in a way not allowed.
+Leaving your king in check.
+Moving through pieces (except knight).
+
+_________________________________________
+
+8️⃣ Touch-Move Rule (Tournament Rule)
+
+If you touch your piece, you must move it (if legal).
+If you touch opponent’s piece, you must capture it (if legal).

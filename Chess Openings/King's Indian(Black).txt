@@ -1,0 +1,12 @@
+King's Indian Opening
+
+Whole base of this opening(For black)
+Nf6, g6, Bg7, d6, e5, O-O, Bg4, Nd7(You can do this base however you like, it's not necessary to play exactly as i showed)
+
+Note:-
+If white plays e4 always play d5 and then continue the base. If they push e5 after you played d6, eat it then the d4 pawn eats e5 then
+Qxd1 and Ng4 threatening a fork as welll as eating the pawn on e5 and then trade it off
+
+Note 2:-
+If they already played on h3, then dont put Bishop to g4 instead do b6 and then Bb7 and if they play h3 after we did Bg4 then trade 
+the knight
